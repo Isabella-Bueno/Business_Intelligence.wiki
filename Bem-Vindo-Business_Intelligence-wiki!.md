@@ -1,4 +1,3 @@
-Bem-Vindo Business_Intelligence wiki!
 
 O Business Intelligence (BI) oferece o apoio para as decisões de forma inteligente, por meio de um processo de captação de dados. 
 
